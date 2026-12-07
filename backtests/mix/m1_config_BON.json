@@ -1,0 +1,14 @@
+{
+  "nom": "M1 - mix cassures (sauvegardé 7 déc 2026, LE BON pour Hyro Core sans limite de temps)",
+  "univers": ["BTCUSDT","ETHUSDT","SOLUSDT","BNBUSDT","XRPUSDT","DOGEUSDT","ADAUSDT","AVAXUSDT","LINKUSDT","LTCUSDT","SUIUSDT","HYPEUSDT"],
+  "jambes": [
+    {"id": "C1", "ut": "4h", "entree": "clôture > plus haut des 55 bougies précédentes", "filtre": "EMA50 > EMA200 (4h)", "sens": "long seulement",
+     "sl_atr": 2, "trailing_atr": 5, "trailing_sur": "plus haute clôture depuis l'entrée", "duree_max_bougies": 60},
+    {"id": "C3", "ut": "1d", "entree": "clôture > plus haut 55 j (long) ou < plus bas 55 j (short)", "filtre": "aucun", "sens": "long et short",
+     "sl_atr": 2, "trailing_atr": 5, "duree_max_bougies": 60}
+  ],
+  "atr": 14, "entree_a": "ouverture de la bougie suivante",
+  "risque_par_trade_pct": 0.25, "positions_max": 3, "une_position_par_crypto": true,
+  "backtest": {"hyro_sans_limite_2024_25": "75 % validé / 0 % perdu", "hyro_sans_limite_2025_26": "81 % validé / 0 % perdu",
+               "rendement_2024_dec2026": "+27,7 %", "dd_max": "-7 %", "pire_jour": "-2,2 %"}
+}

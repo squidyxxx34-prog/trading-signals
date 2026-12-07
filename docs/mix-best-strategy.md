@@ -28,3 +28,13 @@ Comparaison : bot V9/V10 « One Trade a Day » ≈ 41 % validé / 15-25 % perdu 
 - L'avantage de C1 baisse en 2026 (+0,16 R/trade) ; C3 négatif en 2025 → les deux se compensent, c'est le but du mix.
 - Pire jour −2,8 % avec 4 positions : 3 positions max obligatoire (limite jour 3 %).
 - Biais de survie (cryptos actuelles), limite de temps Hyro à vérifier.
+
+## Sauvegarde
+Config M1 sauvegardée : `backtests/mix/m1_config_BON.json` (LE BON pour Hyro Core sans limite de temps).
+
+## Objectif « validé en 1 mois » (7 déc 2026, `prop_1m.py`, `retry_1m.py`)
+7 mix (M1, M1 + shorts 4h, M1 + cassure 20, tout ensemble, version rapide…) × risque 0,75-3 % × 2-6 positions × mise fixe/adaptée, 30 jours, départ tous les 2 jours.
+- Plafond : **~15 % validé en 30 jours** sur un seul challenge, quel que soit le réglage. Plus de risque = surtout plus de comptes perdus (2 % : 10-13 % validé / 70-78 % perdu).
+- Meilleur réglage 1 mois : **M1 + shorts 4h (cassure 55 en tendance baissière), risque 0,75 %, 3 positions** → 1 challenge : 15 % validé / 59 % perdu (train), 20 / 58 (test) ; en rachetant après chaque échec dans le mois : **18 % (2024-25) / 20 % (2025-26)**, 1,6 challenge acheté en moyenne (2 dans 9 cas sur 10).
+- Le plus prudent en 1 mois : M1 + shorts 4h, 1 %, 2 positions, mise adaptée → 15 % validé / 22-26 % perdu, le reste continue (bascule en M1 0,25 % après le mois).
+- Conclusion : la tendance est trop lente pour valider en 1 mois de façon fiable ; ~1 chance sur 5 au mieux.
